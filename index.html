@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grandpa Site | Black Sand Editions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top">Grandpa Site</a>
+      <p class="header-note">Black Sand Editions</p>
+    </header>
+
+    <section class="hero" id="top">
+      <div class="hero-veil"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">Luxury Photo Shop</p>
+        <h1>See a photo. Click buy.</h1>
+        <p>
+          Artist ideal: the black sand beaches of Iceland. Made by a funny,
+          surreal photographer who will happily say almost anything for a
+          laugh.
+        </p>
+        <p>
+          Choose print, digital, metaphorical, or the in-person hard-drive hand
+          delivery that is intentionally outrageous.
+        </p>
+        <a href="#gallery" class="hero-cta">Enter Collection</a>
+      </div>
+      <p class="scroll-cue">Scroll for the full spread</p>
+    </section>
+
+    <main id="gallery" class="gallery" aria-live="polite"></main>
+
+    <section class="closing">
+      <h2>Simple checkout. Unreasonable beauty.</h2>
+      <p>
+        The in-person hard-drive option means the photographer comes to your
+        place and hands over your files directly. Travel is paid by you.
+      </p>
+    </section>
+
+    <div class="buy-modal" id="buyModal" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="modal-backdrop" data-close-modal="true"></div>
+      <div class="modal-content">
+        <button class="close-modal" data-close-modal="true" aria-label="Close purchase modal">
+          Close
+        </button>
+        <p class="modal-label">Purchase this work</p>
+        <h3 id="modalPhotoName"></h3>
+        <p class="modal-subtitle">Pick one option and buy immediately.</p>
+        <div class="option-list" id="optionList"></div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
