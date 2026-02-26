@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://billymatsumoto.github.io/grandpaSite/sitemap.xml
